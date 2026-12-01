@@ -19,7 +19,8 @@ def validate(text: str) -> str:
     the format. The check runs on every invocation, so a bad entry.txt
     fails loudly instead of submitting a bad line. A joke that lands
     on a shared programmer experience beats a generic pun, so the
-    entry is built on a standup everybody has sat through.
+    entry is built on a standup everybody has sat through — and the
+    punchline only works because the bug quits before the meeting ends.
     """
     line = text.strip()
     if not line:
