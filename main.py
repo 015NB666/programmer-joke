@@ -1,4 +1,4 @@
-"""The One-Liner Room: Funniest Programmer Joke entry for make.fun.
+"""The One-Liner Room: Funniest Programmer Joke entry for make.fun. The validator also rejects any joke that drifts past the 140-character ceiling.
 
 Writes one line of programmer comedy to /output/entry.txt. The joke is
 stored in entry.txt next to this file and copied verbatim, so two runs
